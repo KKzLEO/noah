@@ -25,7 +25,7 @@
 <h2>Where it is stored</h2>
 <ul>
   <li>Sign-in tokens are stored on the owner's computer in a file only the owner's user account can read.</li>
-  <li>Message details are kept in memory while Noah is running and are not written to disk.</li>
+  <li>Noah does not save message details to disk; it keeps them in memory while it runs. So that the page opens quickly, the owner's own browser may keep a copy of the last screen it showed.</li>
   <li>Nothing is sent to any server other than Google's.</li>
 </ul>
 
@@ -48,7 +48,7 @@
 <ul>
   <li><strong>讀取的資料</strong>：Gmail 唯讀，只讀最近信件的寄件人、收件人、主旨、標籤、郵件清單標頭和 Gmail 提供的預覽文字（最多 200 字），不讀附件，不寄、不刪、不封存、不修改信件。Google 日曆的行程，只有擁有者明確要求時才新增或修改。日曆清單唯讀，只讀日曆名稱。</li>
   <li><strong>用途</strong>：只用來在儀表板上給擁有者看自己的信和行程。不用於廣告、不出售、不拿去訓練 AI 或機器學習模型。</li>
-  <li><strong>儲存</strong>：登入權杖存在擁有者的電腦上，只有擁有者的使用者帳號讀得到。信件內容只在 Noah 執行時留在記憶體，不寫進硬碟。除了 Google 之外不傳給任何伺服器。</li>
+  <li><strong>儲存</strong>：登入權杖存在擁有者的電腦上，只有擁有者的使用者帳號讀得到。Noah 不把信件內容寫進硬碟，只在執行時留在記憶體；為了讓頁面開得快，擁有者自己的瀏覽器可能會保留上一次顯示的畫面。除了 Google 之外不傳給任何伺服器。</li>
   <li><strong>分享</strong>：不與任何人分享。如果之後有變，會先更新這一頁。</li>
   <li><strong>移除存取權</strong>：在 Noah 裡中斷該帳號，或到 <a href="https://myaccount.google.com/permissions">Google 帳戶的第三方存取權頁面</a>移除。</li>
 </ul>
